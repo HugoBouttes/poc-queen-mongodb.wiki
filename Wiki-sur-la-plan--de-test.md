@@ -2,12 +2,12 @@
 
 ## Pour l'API Spring Data avec mode update 
 
-* Configuration standard API :  
-* Configuration standard BDD : 
-* Volumétrie forte -> 
-* Volumétrie faible ->
+* Configuration standard API :  2,5 vCPU / 12 go de ram
+* Configuration standard BDD : 2 vCPU / 8 go de ram
+* Volumétrie forte -> 50k SU
+* Volumétrie faible -> 1M SU
 
-* Pente avant et après
+* Pente avant et après : 20 minutes
 
 ------
 ### Tir de calibrage à 1 VU par heure | Volumétrie faible 
