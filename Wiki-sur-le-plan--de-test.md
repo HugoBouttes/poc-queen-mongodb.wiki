@@ -17,9 +17,9 @@
 * Observations : 
 
 ### Tir à 50 Vus par heure 
-* Plage de tir : 
-* Grafana : 
-* Script :  
+* Plage de tir : 16h38 -> 18h18
+* Grafana : https://grafana-demoqueenmongo.dev.insee.io/d/XKhgaUpik/k6-load-testing-results-by-groups?orgId=1&from=1656686100000&to=1656692400000
+* Script :  https://raw.githubusercontent.com/BouttesINSEE/poc-queen-mongodb/main/Scripts/script2.js
 * Observations : 
 ### Tir à 85 Vus par heure 
 * Plage de tir : 
