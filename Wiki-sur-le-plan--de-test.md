@@ -11,9 +11,9 @@
 
 ------
 ### Tir de calibrage à 1 VU par heure | Volumétrie faible 
-* Plage de tir : 
-* Grafana : 
-* Script :  
+* Plage de tir : 14h22 -> 17h02
+* Grafana : https://grafana-demoqueenmongo.dev.insee.io/d/XKhgaUpik/k6-load-testing-results-by-groups?orgId=1&from=1656678000000&to=1656687900000
+* Script :  https://raw.githubusercontent.com/BouttesINSEE/poc-queen-mongodb/main/Scripts/script1-test.js
 * Observations : 
 
 ### Tir à 50 Vus par heure 
