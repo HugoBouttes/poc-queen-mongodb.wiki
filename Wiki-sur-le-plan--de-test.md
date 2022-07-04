@@ -27,9 +27,9 @@
 * Script :  https://raw.githubusercontent.com/BouttesINSEE/poc-queen-mongodb/main/Scripts/script3.js
 * Observations : 
 ### Tir à 167 Vus par heure 
-* Plage de tir : 
-* Grafana : 
-* Script :  
+* Plage de tir : 15h45 -> 17h30 | 04/07/2022
+* Grafana : https://grafana-demoqueenmongo.dev.insee.io/d/XKhgaUpik/k6-load-testing-results-by-groups?orgId=1&from=1656942300000&to=1656948600000
+* Script :  https://raw.githubusercontent.com/BouttesINSEE/poc-queen-mongodb/main/Scripts/script4.js
 * Observations : 
 ### Tir à 334 Vus par heure 
 * Plage de tir : 
