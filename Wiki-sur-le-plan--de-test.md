@@ -75,9 +75,11 @@
 * Observations : 
 
 ### Tir à 50 Vus par heure 
-* Plage de tir : 
-* Grafana : 
-* Script :  
+* Plage de tir : 14h25 -> 16h05 | 05/07/2022
+* Grafana : https://grafana-demoqueenmongo.dev.insee.io/d/XKhgaUpik/k6-load-testing-results-by-groups?orgId=1&from=1657023960000&to=1657030080000
+* MongoDB : https://grafana-demoqueenmongo.dev.insee.io/d/GIwjS63nz/mongodb?orgId=1&from=1657023960000&to=1657030080000
+* JVM Micrometer : https://grafana-demoqueenmongo.dev.insee.io/d/TVQjSe37z/jvm-micrometer?orgId=1&from=1657023960000&to=1657030080000
+* Script :  https://raw.githubusercontent.com/BouttesINSEE/poc-queen-mongodb/main/Scripts/script2.js
 * Observations : 
 ### Tir à 85 Vus par heure 
 * Plage de tir : 
