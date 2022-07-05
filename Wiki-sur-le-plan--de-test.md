@@ -50,8 +50,9 @@
 
 ### Tir à 500 Vus par heure 
 * Plage de tir : 9h30 -> 11h10
-* Grafana : 
+* Grafana : https://grafana-demoqueenmongo.dev.insee.io/d/XKhgaUpik/k6-load-testing-results-by-groups?orgId=1&from=1657006200000&to=1657012500000
 * Script : https://raw.githubusercontent.com/BouttesINSEE/poc-queen-mongodb/main/Scripts/script6.js 
+* https://grafana-demoqueenmongo.dev.insee.io/d/GIwjS63nz/mongodb?orgId=1&from=1657006200000&to=1657012500000
 * Observations : 
 ------
 
