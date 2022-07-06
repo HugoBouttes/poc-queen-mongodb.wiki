@@ -124,4 +124,4 @@
 * MongoDB : https://grafana-demoqueenmongo.dev.insee.io/d/GIwjS63nz/mongodb?orgId=1&from=1657100100000&to=1657106100000
 * JVM Micrometer : https://grafana-demoqueenmongo.dev.insee.io/d/TVQjSe37z/jvm-micrometer?orgId=1&from=1657100100000&to=1657106100000
 * Script :  
-* Observations : 
+* Observations : Des trous dans les VUS et des temps de réponses dépassant les deux secondes !,
