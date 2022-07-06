@@ -116,3 +116,12 @@
 * JVM Micrometer : https://grafana-demoqueenmongo.dev.insee.io/d/TVQjSe37z/jvm-micrometer?orgId=1&from=1657049100000&to=1657055400000
 * Script :  
 * Observations : 
+
+
+### Tir à 1000 Vus par heure 
+* Plage de tir : 21h25 -> 23h05 | 07/07/2022
+* Grafana : https://grafana-demoqueenmongo.dev.insee.io/d/XKhgaUpik/k6-load-testing-results-by-groups?orgId=1&from=1657100100000&to=1657106100000
+* MongoDB : https://grafana-demoqueenmongo.dev.insee.io/d/GIwjS63nz/mongodb?orgId=1&from=1657100100000&to=1657106100000
+* JVM Micrometer : https://grafana-demoqueenmongo.dev.insee.io/d/TVQjSe37z/jvm-micrometer?orgId=1&from=1657100100000&to=1657106100000
+* Script :  
+* Observations : 
